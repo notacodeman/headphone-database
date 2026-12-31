@@ -23,14 +23,14 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 22,SENN_HD660S2,4,2,HD 660S2,Sennheiser HD 660S2,2023,,Active,Headphone,Open Back,Dynamic,38,300,104,No,No,SENN_HD660S,,Revised HD 660S with lower impedance,,Over-Ear,600,Warm Neutral,Sennheiser 2-pin,Yes,260,Verified
 23,SENN_HD560S,4,2,HD 560S,Sennheiser HD 560S,2020,,Active,Headphone,Open Back,Dynamic,38,120,110,No,No,,,Reference value pick,,Over-Ear,200,Neutral,3.5mm,Yes,240,Estimated
 24,SENN_HD400PRO,4,2,HD 400 Pro,Sennheiser HD 400 Pro,2021,,Active,Headphone,Open Back,Dynamic,38,120,110,No,No,,,Budget open-back reference; replaceable earpads,,Over-Ear,100,Neutral,3.5mm,No,240,Estimated
-25,SENN_HD620S,4,2,HD 620S,Sennheiser HD 620S,2024,,Active,Headphone,Closed Back,Dynamic,38,150,107,No,No,,,Closed-back addition to 600 line,,Over-Ear,450,Neutral,Sennheiser 2-pin,Yes,330,Verified
+25,SENN_HD620S,4,2,HD 620S,Sennheiser HD 620S,2024,,Active,Headphone,Closed Back,Dynamic,42,150,107,No,No,,,Closed-back addition to 600 line,,Over-Ear,450,Neutral,Sennheiser 2-pin,Yes,326,Verified
 26,SENN_HD550,4,2,HD 550,Sennheiser HD 550,2025,,Active,Headphone,Open Back,Dynamic,38,50,112,No,No,,,Between HD 505 and HD 600 in the lineup,,Over-Ear,350,Neutral,3.5mm/6.35mm,No,260,Estimated
 27,SENN_MOMENTUM,5,2,Momentum,Sennheiser Momentum,2013,,Discontinued,Headphone,Closed Back,Dynamic,42,18,110,No,No,,SENN_MOMENTUM2,Original Momentum over-ear,,On-Ear,280,Warm,3.5mm,Yes,210,Estimated
 28,SENN_MOMENTUM2,5,2,Momentum 2.0,Sennheiser Momentum 2.0,2015,,Discontinued,Headphone,Closed Back,Dynamic,42,18,113,No,No,SENN_MOMENTUM,SENN_MOMENTUM3,Second-gen closed Momentum,,Over-Ear,350,Warm,3.5mm,Yes,190,Estimated
 29,SENN_MOMENTUM3,5,2,Momentum 3 Wireless,Sennheiser Momentum 3 Wireless,2019,,Discontinued,Headphone,Closed Back,Dynamic,42,18,106,Yes,Yes,SENN_MOMENTUM2,SENN_MOMENTUM4,First Momentum with ANC,,Over-Ear,350,V-Shaped,Wireless,No,305,Verified
 30,SENN_MOMENTUM4,5,2,Momentum 4 Wireless,Sennheiser Momentum 4 Wireless,2022,,Active,Headphone,Closed Back,Dynamic,42,18,107,Yes,Yes,SENN_MOMENTUM3,SENN_MOMENTUM5,"Extended battery life, refined ANC",,Over-Ear,350,V-Shaped,Wireless,No,293,Verified
-31,SENN_MOMENTUM5,5,2,Momentum 5 Wireless,Sennheiser Momentum 5 Wireless,2024,,Active,Headphone,Closed Back,Dynamic,42,18,107,Yes,Yes,SENN_MOMENTUM4,,Latest flagship wireless Momentum,,Over-Ear,400,V-Shaped,Wireless,No,293,Verified
-32,SENN_HDB630,6,2,HDB 630,Sennheiser HDB 630,2025,,Active,Headphone,Closed Back,Dynamic,40,32,107,Yes,Yes,,,First wireless model in the audiophile 600 line,,Over-Ear,450,Warm Neutral,Wireless,No,355,Estimated
+31,SENN_MOMENTUM5,5,2,Momentum 5 Wireless,Sennheiser Momentum 5 Wireless,2026,,Active,Headphone,Closed Back,Dynamic,42,520,108,Yes,Yes,SENN_MOMENTUM4,,"Launched June 2026; user-replaceable battery, aptX Lossless, 57 hr with ANC",,Over-Ear,400,V-Shaped,Wireless,No,290,Verified
+32,SENN_HDB630,6,2,HDB 630,Sennheiser HDB 630,2025,,Active,Headphone,Closed Back,Dynamic,40,32,107,Yes,Yes,,,First wireless model in the audiophile 600 line,,Over-Ear,450,Warm Neutral,Wireless,No,311,Estimated
 33,SENN_ACCENTUM,7,2,Accentum Wireless,Sennheiser Accentum Wireless,2023,,Active,Headphone,Closed Back,Dynamic,36,18,107,Yes,Yes,,SENN_ACCENTUMPLUS,Budget wireless ANC line,,Over-Ear,230,V-Shaped,Wireless,No,240,Estimated
 34,SENN_ACCENTUMPLUS,7,2,Accentum Plus,Sennheiser Accentum Plus Wireless,2024,,Active,Headphone,Closed Back,Dynamic,36,18,107,Yes,Yes,SENN_ACCENTUM,,Adds ANC tuning refinements to Accentum,,Over-Ear,280,V-Shaped,Wireless,No,280,Estimated
 35,PHIL_X1,8,3,X1,Philips Fidelio X1,2012,,Discontinued,Headphone,Open Back,Dynamic,50,30,100,No,No,,PHIL_X2,Open-back debut of the Fidelio X line,,Over-Ear,300,Warm,3.5mm,Yes,375,Estimated
@@ -51,8 +51,8 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 50,ATECH_R70XA,11,4,ATH-R70xa,Audio-Technica ATH-R70xa,2025,,Active,Studio,Open Back,Dynamic,45,470,99,No,No,ATECH_R70X,,Flagship open reference monitor,,Over-Ear,349,Neutral,3.5mm,Yes,340,Estimated
 51,ATECH_R50X,11,4,ATH-R50x,Audio-Technica ATH-R50x,2025,,Active,Studio,Open Back,Dynamic,45,39,98,No,No,,,Mid-tier R-series reference,,Over-Ear,159,Neutral,3.5mm,Yes,320,Estimated
 52,ATECH_R30X,11,4,ATH-R30x,Audio-Technica ATH-R30x,2025,,Active,Studio,Open Back,Dynamic,45,44,98,No,No,,,Entry-level R-series reference,,Over-Ear,99,Neutral,3.5mm,Yes,300,Estimated
-53,ATECH_ADX5000,12,4,ATH-ADX5000,Audio-Technica ATH-ADX5000,2017,,Active,Headphone,Open Back,Dynamic,58,420,100,No,No,,,Flagship open-back,,Over-Ear,1000,Neutral,A2DC,Yes,270,Verified
-54,ATECH_ADX3000,12,4,ATH-ADX3000,Audio-Technica ATH-ADX3000,2025,,Active,Headphone,Open Back,Dynamic,58,48,101,No,No,,,Flagship AD-series open reference,,Over-Ear,1099,Analytical,A2DC,Yes,320,Estimated
+53,ATECH_ADX5000,12,4,ATH-ADX5000,Audio-Technica ATH-ADX5000,2017,,Active,Headphone,Open Back,Dynamic,58,420,100,No,No,,,Flagship open-back,,Over-Ear,2199,Neutral,A2DC,Yes,270,Verified
+54,ATECH_ADX3000,12,4,ATH-ADX3000,Audio-Technica ATH-ADX3000,2025,,Active,Headphone,Open Back,Dynamic,58,48,101,No,No,,,"Entry model of the ADX open-air line, below ADX5000 and ADX7000",,Over-Ear,1099,Analytical,A2DC,Yes,320,Estimated
 55,ATECH_AD700X,12,4,ATH-AD700X,Audio-Technica ATH-AD700X,2012,,Active,Headphone,Open Back,Dynamic,53,38,100,No,No,,,Wide soundstage open reference,,Over-Ear,149,Neutral,3.5mm,No,285,Estimated
 56,ATECH_AD900X,12,4,ATH-AD900X,Audio-Technica ATH-AD900X,2012,,Active,Headphone,Open Back,Dynamic,53,38,100,No,No,,,Higher-tier AD-series open reference,,Over-Ear,229,Neutral,3.5mm,No,240,Estimated
 57,ATECH_WP900,13,4,ATH-WP900,Audio-Technica ATH-WP900,2019,,Active,Headphone,Closed Back,Dynamic,53,38,100,No,No,,,Flame maple wood earcups,,Over-Ear,400,Warm,3.5mm,Yes,285,Estimated
@@ -92,19 +92,19 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 91,BOSE_NC700,22,7,Noise Cancelling 700,Bose Noise Cancelling Headphones 700,2019,,Active,Headphone,Closed Back,Dynamic,40,32,107,Yes,Yes,,,Premium business/travel line,,Over-Ear,380,Warm,Wireless,No,254,Estimated
 92,BOSE_QCULTRA,21,7,QuietComfort Ultra,Bose QuietComfort Ultra Headphones,2023,,Active,Headphone,Closed Back,Dynamic,40,32,107,Yes,Yes,,BOSE_QCULTRA2,Immersive spatial audio,,Over-Ear,430,Warm,Wireless,No,253,Estimated
 93,BOSE_QCULTRA2,21,7,QuietComfort Ultra (2nd Gen),Bose QuietComfort Ultra Headphones (2nd Gen),2025,,Active,Headphone,Closed Back,Dynamic,40,32,107,Yes,Yes,BOSE_QCULTRA,,Updated QC Ultra with lighter build,,Over-Ear,450,Warm,Wireless,No,250,Estimated
-94,BOSE_QCHP,21,7,QuietComfort Headphones,Bose QuietComfort Headphones,2024,,Active,Headphone,Closed Back,Dynamic,40,32,107,Yes,Yes,BOSE_QC45,,Mid-tier sibling to QC Ultra,,Over-Ear,350,Warm,Wireless,No,240,Estimated
+94,BOSE_QCHP,21,7,QuietComfort Headphones,Bose QuietComfort Headphones,2024,,Active,Headphone,Closed Back,Dynamic,40,32,107,Yes,Yes,BOSE_QC45,BOSE_QCHP2,Mid-tier sibling to QC Ultra,,Over-Ear,350,Warm,Wireless,No,240,Estimated
 95,AUDEZE_LCD2,23,8,LCD-2,Audeze LCD-2,2009,,Legacy Active,Headphone,Open Back,Planar Magnetic,106,70,101,No,No,,,The headphone that launched Audeze,,Over-Ear,1200,Warm Neutral,Dual mini-XLR,Yes,585,Verified
 96,AUDEZE_LCD3,23,8,LCD-3,Audeze LCD-3,2011,,Active,Headphone,Open Back,Planar Magnetic,106,110,102,No,No,,,Flagship-tier LCD planar,,Over-Ear,2000,Warm Neutral,Dual mini-XLR,Yes,550,Verified
-97,AUDEZE_LCDX,23,8,LCD-X,Audeze LCD-X,2013,,Active,Headphone,Open Back,Planar Magnetic,106,20,103,No,No,,,Studio reference,,Over-Ear,1200,Neutral,Dual mini-XLR,Yes,600,Verified
+97,AUDEZE_LCDX,23,8,LCD-X,Audeze LCD-X,2013,,Active,Headphone,Open Back,Planar Magnetic,106,20,103,No,No,,,Studio reference,,Over-Ear,1200,Neutral,Dual mini-XLR,Yes,612,Verified
 98,AUDEZE_LCDXC,23,8,LCD-XC,Audeze LCD-XC,2013,,Active,Headphone,Closed Back,Planar Magnetic,106,20,103,No,No,,,Closed-back LCD planar,,Over-Ear,1300,U-Shaped,Dual mini-XLR,Yes,695,Verified
 99,AUDEZE_LCD4,23,8,LCD-4,Audeze LCD-4,2015,,Discontinued,Headphone,Open Back,Planar Magnetic,106,200,97,No,No,,,Former flagship,,Over-Ear,4000,Analytical,Dual mini-XLR,Yes,735,Verified
 100,AUDEZE_LCD1,23,8,LCD-1,Audeze LCD-1,2020,,Active,Headphone,Open Back,Planar Magnetic,90,16,99,No,No,,,Lightweight portable planar,,Over-Ear,399,Warm,3.5mm,Yes,250,Estimated
 101,AUDEZE_LCD5,23,8,LCD-5,Audeze LCD-5,2021,2026,Discontinued,Headphone,Open Back,Planar Magnetic,90,14,90,No,No,,AUDEZE_LCD5S,Flagship planar; replaced by LCD-5s,,Over-Ear,4500,Warm Neutral,Dual mini-XLR,Yes,420,Verified
-102,AUDEZE_LCD5S,23,8,LCD-5S,Audeze LCD-5S,2024,,Active,Headphone,Open Back,Planar Magnetic,90,14,90,No,No,AUDEZE_LCD5,,Studio-tuned LCD-5; different pad set and EQ voicing,,Over-Ear,4500,Warm Neutral,Dual mini-XLR,Yes,420,Estimated
-103,AUDEZE_MM500,24,8,MM-500,Audeze MM-500,2022,,Active,Studio,Open Back,Planar Magnetic,90,16,100,No,No,,,Co-developed with Manny Marroquin,,Over-Ear,1500,Neutral,3.5mm,Yes,360,Verified
-104,AUDEZE_MM100,24,8,MM-100,Audeze MM-100,2023,,Active,Studio,Open Back,Planar Magnetic,90,16,103,No,No,,,Studio reference co-developed with Manny Marroquin,,Over-Ear,400,Warm Neutral,3.5mm,Yes,260,Verified
+102,AUDEZE_LCD5S,23,8,LCD-5S,Audeze LCD-5S,2026,,Active,Headphone,Open Back,Planar Magnetic,90,35,90,No,No,AUDEZE_LCD5,,Successor to LCD-5; adds SLAM acoustic system,,Over-Ear,4500,Warm Neutral,Dual mini-XLR,Yes,475,Estimated
+103,AUDEZE_MM500,24,8,MM-500,Audeze MM-500,2022,,Active,Studio,Open Back,Planar Magnetic,90,16,100,No,No,,AUDEZE_MM520,Co-developed with Manny Marroquin,,Over-Ear,1500,Neutral,3.5mm,Yes,360,Verified
+104,AUDEZE_MM100,24,8,MM-100,Audeze MM-100,2023,,Active,Studio,Open Back,Planar Magnetic,90,18,103,No,No,,,Studio reference co-developed with Manny Marroquin,,Over-Ear,400,Warm Neutral,3.5mm,Yes,475,Verified
 105,AUDEZE_CRBN,26,8,CRBN,Audeze CRBN,2022,,Active,Headphone,Open Back,Electrostatic,,,102,No,No,,,Carbon-nanotube electrostatic,,Over-Ear,4500,Warm,Electrostatic,No,650,Estimated
-106,AUDEZE_MAXWELL,25,8,Maxwell,Audeze Maxwell,2023,,Active,Gaming,Closed Back,Planar Magnetic,90,32,111,Yes,No,,AUDEZE_MAXWELL2,Wireless gaming planar,,Over-Ear,300,Warm,Wireless,No,265,Estimated
+106,AUDEZE_MAXWELL,25,8,Maxwell,Audeze Maxwell,2023,,Active,Gaming,Closed Back,Planar Magnetic,90,32,111,Yes,No,,AUDEZE_MAXWELL2,Wireless gaming planar,,Over-Ear,300,Warm,Wireless,No,490,Estimated
 107,AUDEZE_MAXWELL2,25,8,Maxwell 2,Audeze Maxwell 2,2025,,Active,Gaming,Closed Back,Planar Magnetic,90,32,111,Yes,No,AUDEZE_MAXWELL,,Updated wireless gaming planar,,Over-Ear,329,Warm,Wireless,No,350,Estimated
 108,HIFIMAN_HE400,27,9,HE-400,HiFiMan HE-400,2011,,Discontinued,Headphone,Open Back,Planar Magnetic,90,50,92,No,No,,HIFIMAN_HE400I,Early affordable planar entry,,Over-Ear,400,Bright,Dual 3.5mm,Yes,440,Estimated
 109,HIFIMAN_HE400I,27,9,HE-400i,HiFiMan HE-400i,2014,,Discontinued,Headphone,Open Back,Planar Magnetic,90,35,93,No,No,HIFIMAN_HE400,,Updated HE-400 with easier drive,,Over-Ear,250,Bright,Dual 3.5mm,Yes,370,Estimated
@@ -112,7 +112,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 111,HIFIMAN_HE560,27,9,HE-560,HiFiMan HE-560,2014,,Active,Headphone,Open Back,Planar Magnetic,90,50,90,No,No,,,Mid-tier open planar,,Over-Ear,900,Bright,Dual 3.5mm,Yes,375,Estimated
 112,HIFIMAN_HE560V4,27,9,HE-560 V4,HiFiMan HE-560 V4,2019,,Active,Headphone,Open Back,Planar Magnetic,90,45,90,No,No,HIFIMAN_HE560,,Refined version 4 of the HE-560; asymmetric magnetic circuit; improved channel matching,,Over-Ear,900,Bright,Dual 3.5mm,Yes,370,Estimated
 113,HIFIMAN_HER10D,27,9,HE-R10D,HiFiMan HE-R10D,2018,,Active,Headphone,Closed Back,Dynamic,50,32,94,No,No,,,Dynamic closed-back flagship; 50mm topology driver; tribute to Sony R10; wood cups,,Over-Ear,6000,Warm,Dual 3.5mm,Yes,450,Estimated
-114,HIFIMAN_HE6SE,27,9,HE6se,HiFiMan HE6se,2018,,Active,Headphone,Open Back,Planar Magnetic,90,50,86,No,No,,,Hard-to-drive planar,,Over-Ear,1800,Bright,Dual 3.5mm,Yes,458,Estimated
+114,HIFIMAN_HE6SE,27,9,HE6se,HiFiMan HE6se,2018,,Active,Headphone,Open Back,Planar Magnetic,90,50,86,No,No,,HIFIMAN_HE6REMASTERED,Hard-to-drive planar,,Over-Ear,1800,Bright,Dual 3.5mm,Yes,458,Estimated
 115,HIFIMAN_SUNDARA,32,9,Sundara,HiFiMan Sundara,2018,,Active,Headphone,Open Back,Planar Magnetic,90,37,94,No,No,,,Popular mid-tier planar,,Over-Ear,350,Neutral Bright,Dual 3.5mm,Yes,372,Verified
 116,HIFIMAN_ANANDA,29,9,Ananda,HiFiMan Ananda,2018,,Active,Headphone,Open Back,Planar Magnetic,90,25,103,No,No,,HIFIMAN_ANANDANANO,Popular mid-tier open planar,,Over-Ear,700,Warm Neutral,Dual 3.5mm,Yes,399,Verified
 117,HIFIMAN_ANANDANANO,29,9,Ananda Nano,HiFiMan Ananda Nano,2023,,Active,Headphone,Open Back,Planar Magnetic,90,16,103,No,No,HIFIMAN_ANANDA,,"Lighter, more portable Ananda",,Over-Ear,649,Neutral,Dual 3.5mm,Yes,380,Estimated
@@ -134,8 +134,8 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 133,FOCAL_CELESTEE,36,10,Celestee,Focal Celestee,2021,,Active,Headphone,Closed Back,Dynamic,40,35,105,No,No,,,Premium closed-back with Alcantara earpads,,Over-Ear,1000,U-Shaped,3.5mm,Yes,420,Verified
 134,FOCAL_BATHYS,37,10,Bathys,Focal Bathys,2022,,Active,Headphone,Closed Back,Dynamic,40,35,106,Yes,Yes,,FOCAL_BATHYSMG,First Focal wireless ANC,,Over-Ear,800,U-Shaped,3.5mm,Yes,360,Verified
 135,FOCAL_BATHYSMG,37,10,Bathys MG,Focal Bathys MG,2025,,Active,Headphone,Closed Back,Dynamic,40,35,106,Yes,Yes,FOCAL_BATHYS,,Magnesium driver edition,,Over-Ear,1299,Neutral,Wireless,No,450,Estimated
-136,FOCAL_AZURYS,38,10,Azurys,Focal Azurys,2025,,Active,Headphone,Closed Back,Dynamic,40,35,106,No,No,,,Affordable closed-back,,Over-Ear,500,Neutral,3.5mm,Yes,335,Verified
-137,FOCAL_HADENYS,38,10,Hadenys,Focal Hadenys,2025,,Active,Headphone,Open Back,Dynamic,40,55,100,No,No,,,Affordable open-back,,Over-Ear,1600,Neutral,3.5mm,Yes,450,Verified
+136,FOCAL_AZURYS,38,10,Azurys,Focal Azurys,2025,,Active,Headphone,Closed Back,Dynamic,40,26,100,No,No,,,Affordable closed-back,,Over-Ear,599,Neutral,3.5mm,Yes,306,Verified
+137,FOCAL_HADENYS,38,10,Hadenys,Focal Hadenys,2025,,Active,Headphone,Open Back,Dynamic,40,55,100,No,No,,,Affordable open-back,,Over-Ear,749,Neutral,3.5mm,Yes,450,Verified
 138,BW_P5,39,11,P5,Bowers & Wilkins P5,2010,,Discontinued,Headphone,Closed Back,Dynamic,40,32,105,No,No,,,First B&W headphone,,On-Ear,300,Warm,3.5mm,No,215,Estimated
 139,BW_P7,39,11,P7,Bowers & Wilkins P7,2013,,Discontinued,Headphone,Closed Back,Dynamic,40,22,102,No,No,,,Closed on-ear with detachable cable,,Over-Ear,400,Warm,3.5mm,No,290,Estimated
 140,BW_P9,39,11,P9 Signature,Bowers & Wilkins P9 Signature,2016,,Discontinued,Headphone,Closed Back,Dynamic,40,30,104,No,No,,,"Flagship P-series, leather and aluminum build",,Over-Ear,900,Warm,3.5mm,No,350,Estimated
@@ -143,7 +143,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 142,BW_PX7,40,11,PX7,Bowers & Wilkins PX7,2019,,Discontinued,Headphone,Closed Back,Dynamic,40,22,100,Yes,Yes,BW_PX,BW_PX7S2,Successor to PX,,Over-Ear,380,Warm,Wireless,No,310,Estimated
 143,BW_PX7S2,40,11,Px7 S2,Bowers & Wilkins Px7 S2,2022,,Discontinued,Headphone,Closed Back,Dynamic,40,22,100,Yes,Yes,BW_PX7,BW_PX7S2E,Revised drivers and ANC over PX7,,Over-Ear,380,Warm,Wireless,No,307,Estimated
 144,BW_PX7S2E,40,11,Px7 S2e,Bowers & Wilkins Px7 S2e,2023,,Discontinued,Headphone,Closed Back,Dynamic,40,22,100,Yes,Yes,BW_PX7S2,BW_PX7S3,Minor refinement of Px7 S2,,Over-Ear,399,Warm,Wireless,No,307,Estimated
-145,BW_PX7S3,40,11,Px7 S3,Bowers & Wilkins Px7 S3,2025,,Active,Headphone,Closed Back,Dynamic,40,22,100,Yes,Yes,BW_PX7S2E,,Latest generation Px7,,Over-Ear,380,Warm,Wireless,No,300,Estimated
+145,BW_PX7S3,40,11,Px7 S3,Bowers & Wilkins Px7 S3,2025,,Active,Headphone,Closed Back,Dynamic,40,22,100,Yes,Yes,BW_PX7S2E,,Latest generation Px7,,Over-Ear,479,Warm,Wireless,No,300,Estimated
 146,BW_PX8,40,11,Px8,Bowers & Wilkins Px8,2022,,Active,Headphone,Closed Back,Dynamic,40,22,100,Yes,Yes,,BW_PX8S2,Carbon cone drivers,,Over-Ear,700,Warm,Wireless,No,309,Estimated
 147,BW_PX8S2,40,11,Px8 S2,Bowers & Wilkins Px8 S2,2025,,Active,Headphone,Closed Back,Dynamic,40,22,100,Yes,Yes,BW_PX8,,Updated flagship Px8,,Over-Ear,799,Warm,Wireless,No,320,Estimated
 148,GRADO_SR60X,41,12,SR60x,Grado SR60x,2021,,Active,Headphone,Open Back,Dynamic,44,32,99,No,No,,,Entry-level Prestige Series X,,On-Ear,100,Bright,3.5mm,No,175,Verified
@@ -154,10 +154,10 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 153,GRADO_GS3000X,43,12,GS3000x,Grado GS3000x,2021,,Active,Headphone,Open Back,Dynamic,44,32,99,No,No,,,Cocobolo flagship,,On-Ear,1700,Bright,3.5mm,No,350,Verified
 154,GRADO_HEMP,41,12,Hemp,Grado Hemp Headphone,2020,,Discontinued,Headphone,Open Back,Dynamic,44,32,99,No,No,,,Limited hemp-housing model,,On-Ear,420,Bright,3.5mm,No,220,Estimated
 155,GRADO_GW100X,44,12,GW100x,Grado GW100x,2021,,Active,Headphone,Open Back,Dynamic,44,32,99,Yes,No,,,Wireless open-back,,On-Ear,300,Bright,Wireless,Yes,265,Verified
-156,MEZE_99CLASSICS,45,13,99 Classics,Meze 99 Classics,2015,,Active,Headphone,Closed Back,Dynamic,40,32,103,No,No,,,Walnut wood earcups,,Over-Ear,310,Warm,3.5mm,Yes,260,Verified
+156,MEZE_99CLASSICS,45,13,99 Classics,Meze 99 Classics,2015,,Active,Headphone,Closed Back,Dynamic,40,32,103,No,No,,MEZE_99CLASSICS2,Walnut wood earcups,,Over-Ear,310,Warm,3.5mm,Yes,260,Verified
 157,MEZE_99NEO,45,13,99 Neo,Meze 99 Neo,2017,,Active,Headphone,Closed Back,Dynamic,40,26,103,No,No,,,Budget-friendly version of the 99 Classics,,Over-Ear,199,Warm,3.5mm,Yes,260,Estimated
 158,MEZE_109PRO,45,13,109 Pro,Meze 109 Pro,2022,,Active,Headphone,Open Back,Dynamic,50,40,112,No,No,,,Open-back dynamic,,Over-Ear,800,Warm Neutral,3.5mm,Yes,332,Verified
-159,MEZE_105AER,45,13,105 AER,Meze 105 AER,2024,,Active,Headphone,Open Back,Dynamic,50,40,112,No,No,,,Open-back dynamic debut from Meze,,Over-Ear,449,Warm,3.5mm,Yes,380,Estimated
+159,MEZE_105AER,45,13,105 AER,Meze 105 AER,2024,,Active,Headphone,Open Back,Dynamic,50,40,112,No,No,,,Open-back dynamic debut from Meze,,Over-Ear,399,Warm,3.5mm,Yes,380,Estimated
 160,MEZE_EMPYREAN,46,13,Empyrean,Meze Empyrean,2018,,Active,Headphone,Open Back,Planar Magnetic,88,31.6,100,No,No,,,Isodynamic hybrid array,,Over-Ear,3000,Warm,mini-XLR,Yes,430,Verified
 161,MEZE_ELITE,46,13,Elite,Meze Elite,2021,,Active,Headphone,Open Back,Planar Magnetic,88,31.6,101,No,No,,,Flagship planar,,Over-Ear,4000,Warm,mini-XLR,Yes,430,Verified
 162,MEZE_LIRIC,46,13,Liric,Meze Liric,2022,,Active,Headphone,Closed Back,Planar Magnetic,88,31.6,101,No,No,,MEZE_LIRIC2,Closed planar,,Over-Ear,2000,Warm Neutral,3.5mm,Yes,333,Verified
@@ -169,13 +169,13 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 168,DCA_ETHER2,48,14,Ether 2,Dan Clark Audio Ether 2,2018,,Active,Headphone,Open Back,Planar Magnetic,89,16,88,No,No,,,Second-gen Ether planar,,Over-Ear,1500,Warm Neutral,mini-XLR,Yes,290,Verified
 169,DCA_STEALTH,49,14,Stealth,Dan Clark Audio Stealth,2021,,Active,Headphone,Closed Back,Planar Magnetic,89,23,86,No,No,,,"AMTS tuning, closed flagship",,Over-Ear,4000,Analytical,mini-XLR,Yes,415,Verified
 170,DCA_EXPANSE,49,14,Expanse,Dan Clark Audio Expanse,2022,,Active,Headphone,Open Back,Planar Magnetic,89,23,91,No,No,,,Open-back sibling of Stealth,,Over-Ear,4000,Neutral Bright,mini-XLR,Yes,415,Verified
-171,DCA_E3,49,14,E3,Dan Clark Audio E3,2024,,Active,Headphone,Closed Back,Planar Magnetic,89,16,92,No,No,,,Brings AMTS to lower price,,Over-Ear,899,Warm,mini-XLR,Yes,320,Estimated
+171,DCA_E3,49,14,E3,Dan Clark Audio E3,2024,,Active,Headphone,Closed Back,Planar Magnetic,89,27,90,No,No,,,Brings AMTS to lower price,,Over-Ear,2299,Warm,mini-XLR,Yes,455,Estimated
 172,DCA_CORINA,49,14,Corina,Dan Clark Audio Corina,2023,,Active,Headphone,Open Back,Electrostatic,,23,93,No,No,,,Electrostatic flagship,,Over-Ear,4300,Warm,mini-XLR,Yes,450,Estimated
 173,APPLE_AIRPODSMAX,50,15,AirPods Max,Apple AirPods Max,2020,,Discontinued,Headphone,Closed Back,Dynamic,40,35,100,Yes,Yes,,APPLE_AIRPODSMAXUSBC,Lightning port,,Over-Ear,550,V-Shaped,Lightning,No,385,Estimated
-174,APPLE_AIRPODSMAXUSBC,50,15,AirPods Max (USB-C),Apple AirPods Max (USB-C),2024,,Active,Headphone,Closed Back,Dynamic,40,35,100,Yes,Yes,APPLE_AIRPODSMAX,,"USB-C, lossless audio support",,Over-Ear,550,V-Shaped,USB-C,No,385,Estimated
+174,APPLE_AIRPODSMAXUSBC,50,15,AirPods Max (USB-C),Apple AirPods Max (USB-C),2024,,Discontinued,Headphone,Closed Back,Dynamic,40,35,100,Yes,Yes,APPLE_AIRPODSMAX,APPLE_AIRPODSMAX2,"USB-C, lossless audio support",,Over-Ear,550,V-Shaped,USB-C,No,385,Estimated
 175,BEATS_STUDIO2,51,16,Studio 2,Beats Studio 2 Wireless,2014,,Discontinued,Headphone,Closed Back,Dynamic,40,32,104,Yes,Yes,,BEATS_STUDIO3,First wireless Studio,,Over-Ear,300,V-Shaped,Wireless,No,220,Estimated
 176,BEATS_STUDIO3,51,16,Studio 3,Beats Studio 3 Wireless,2017,,Discontinued,Headphone,Closed Back,Dynamic,40,32,104,Yes,Yes,BEATS_STUDIO2,BEATS_STUDIOPRO,Adds Pure ANC and W1 chip,,Over-Ear,350,V-Shaped,Wireless,No,260,Estimated
-177,BEATS_STUDIOPRO,51,16,Studio Pro,Beats Studio Pro,2023,,Active,Headphone,Closed Back,Dynamic,40,32,104,Yes,Yes,BEATS_STUDIO3,,Successor to Studio3 with USB-C audio,,Over-Ear,350,V-Shaped,Wireless,No,260,Estimated
+177,BEATS_STUDIOPRO,51,16,Studio Pro,Beats Studio Pro,2023,,Active,Headphone,Closed Back,Dynamic,40,32,104,Yes,Yes,BEATS_STUDIO3,BEATS_360,Successor to Studio3 with USB-C audio,,Over-Ear,350,V-Shaped,Wireless,No,260,Estimated
 178,BEATS_SOLO3,52,16,Solo 3,Beats Solo 3 Wireless,2016,,Discontinued,Headphone,Closed Back,Dynamic,40,32,110,Yes,No,,BEATS_SOLO4,Wireless update to Solo2,,On-Ear,200,V-Shaped,Wireless,No,215,Estimated
 179,BEATS_SOLO4,52,16,Solo 4,Beats Solo 4,2024,,Active,Headphone,Closed Back,Dynamic,40,32,110,Yes,No,BEATS_SOLO3,,Successor to Solo3 Wireless,,On-Ear,200,V-Shaped,Wireless,No,220,Estimated
 180,SHURE_SRH1540,53,17,SRH1540,Shure SRH1540,2014,,Active,Studio,Closed Back,Dynamic,46,46,99,No,No,,,Closed-back flagship reference,,Over-Ear,500,Analytical,MMCX,Yes,322,Verified
@@ -192,12 +192,12 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 191,HYPERX_CLOUD2,57,19,Cloud II,HyperX Cloud II,2015,,Active,Gaming,Closed Back,Dynamic,53,60,98,No,No,,,Long-running wired classic,,Over-Ear,100,V-Shaped,3.5mm,No,320,Estimated
 192,HYPERX_CLOUDALPHA,57,19,Cloud Alpha,HyperX Cloud Alpha,2017,,Active,Gaming,Closed Back,Dynamic,50,65,98,No,No,,,Dual-chamber drivers,,Over-Ear,100,V-Shaped,3.5mm,No,298,Estimated
 193,HYPERX_CLOUDALPHAW,57,19,Cloud Alpha Wireless,HyperX Cloud Alpha Wireless,2022,,Active,Gaming,Closed Back,Dynamic,50,62,98,Yes,No,,,~300hr battery life,,Over-Ear,200,V-Shaped,Wireless,No,335,Estimated
-194,HYPERX_CLOUD3,57,19,Cloud III,HyperX Cloud III,2023,,Active,Gaming,Closed Back,Dynamic,53,60,98,No,No,HYPERX_CLOUD2,,Updated Cloud Alpha successor,,Over-Ear,100,V-Shaped,3.5mm,No,335,Estimated
+194,HYPERX_CLOUD3,57,19,Cloud III,HyperX Cloud III,2023,,Active,Gaming,Closed Back,Dynamic,53,64,98,No,No,HYPERX_CLOUD2,,Updated Cloud Alpha successor,,Over-Ear,100,V-Shaped,3.5mm,No,308,Estimated
 195,HYPERX_CLOUD3W,57,19,Cloud III Wireless,HyperX Cloud III Wireless,2023,,Active,Gaming,Closed Back,Dynamic,40,32,98,Yes,No,,,Wireless version of Cloud III,,Over-Ear,170,V-Shaped,Wireless,No,350,Estimated
 196,RAZER_BSV2,58,20,BlackShark V2,Razer BlackShark V2,2020,,Active,Gaming,Closed Back,Dynamic,50,32,100,No,No,,,TriForce Titanium drivers,,Over-Ear,100,V-Shaped,3.5mm,No,262,Estimated
 197,RAZER_BSV2PRO,58,20,BlackShark V2 Pro,Razer BlackShark V2 Pro,2020,,Active,Gaming,Closed Back,Dynamic,50,32,100,Yes,No,,RAZER_BSV2PRO23,Wireless esports-focused headset,,Over-Ear,180,V-Shaped,Wireless,No,320,Estimated
 198,RAZER_BSV2PRO23,58,20,BlackShark V2 Pro (2023),Razer BlackShark V2 Pro (2023),2023,,Active,Gaming,Closed Back,Dynamic,50,32,100,Yes,No,RAZER_BSV2PRO,,Refreshed BlackShark V2 Pro,,Over-Ear,200,V-Shaped,Wireless,No,320,Estimated
-199,RAZER_BSV3PRO,58,20,BlackShark V3 Pro,Razer BlackShark V3 Pro,2025,,Active,Gaming,Closed Back,Dynamic,50,32,100,Yes,No,,,HyperClear mic,,Over-Ear,250,V-Shaped,Wireless,No,320,Estimated
+199,RAZER_BSV3PRO,58,20,BlackShark V3 Pro,Razer BlackShark V3 Pro,2025,,Active,Gaming,Closed Back,Dynamic,50,32,100,Yes,Yes,,,HyperClear mic,,Over-Ear,250,V-Shaped,Wireless,No,320,Estimated
 200,RAZER_KRAKENV3,59,20,Kraken V3,Razer Kraken V3,2021,,Active,Gaming,Closed Back,Dynamic,50,32,109,No,No,,,Wired version with chroma lighting,,Over-Ear,100,V-Shaped,3.5mm,No,320,Estimated
 201,RAZER_KRAKENV4PRO,59,20,Kraken V4 Pro,Razer Kraken V4 Pro,2025,,Active,Gaming,Closed Back,Dynamic,50,32,109,Yes,No,,,Flagship wireless Kraken,,Over-Ear,250,V-Shaped,Wireless,No,400,Estimated
 202,LOGI_GPROX,60,21,G Pro X,Logitech G Pro X,2019,,Discontinued,Gaming,Closed Back,Dynamic,50,35,91,No,No,,LOGI_GPROX2,Blue VO!CE mic,,Over-Ear,130,V-Shaped,3.5mm,No,320,Estimated
@@ -209,13 +209,13 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 208,ASTRO_A40TR,62,22,A40 TR,Astro A40 TR,2017,,Active,Gaming,Open Back,Dynamic,40,48,118,No,No,,,Modular wired esports headset,,Over-Ear,150,V-Shaped,3.5mm,No,336,Estimated
 209,TB_STEALTH700G2,63,23,Stealth 700 Gen 2,Turtle Beach Stealth 700 Gen 2,2020,,Active,Gaming,Closed Back,Dynamic,50,32,95,Yes,No,,,Wireless flagship with ANC,,Over-Ear,150,V-Shaped,Wireless,No,322,Estimated
 210,TB_STEALTHPRO,63,23,Stealth Pro,Turtle Beach Stealth Pro,2023,,Active,Gaming,Closed Back,Dynamic,50,32,95,Yes,Yes,,,"Swappable batteries, ANC",,Over-Ear,250,V-Shaped,Wireless,No,397,Estimated
-211,TB_ATLASAIR,63,23,Atlas Air,Turtle Beach Atlas Air,2024,,Active,Gaming,Open Back,Dynamic,50,32,95,Yes,No,,,Open-back wireless,,Over-Ear,150,V-Shaped,Wireless,No,335,Estimated
+211,TB_ATLASAIR,63,23,Atlas Air,Turtle Beach Atlas Air,2024,,Active,Gaming,Open Back,Dynamic,40,32,95,Yes,No,,,Open-back wireless,,Over-Ear,150,V-Shaped,Wireless,No,301,Estimated
 212,CORSAIR_VIRTUOSO,64,24,Virtuoso RGB Wireless,Corsair Virtuoso RGB Wireless,2019,,Active,Gaming,Closed Back,Dynamic,50,32,109,Yes,No,,,Flagship wireless gaming headset,,Over-Ear,180,V-Shaped,Wireless,No,385,Estimated
 213,CORSAIR_VIRTUOSOXT,64,24,Virtuoso RGB Wireless XT,Corsair Virtuoso RGB Wireless XT,2021,,Active,Gaming,Closed Back,Dynamic,50,32,109,Yes,No,,,Refined Virtuoso with better mic,,Over-Ear,170,V-Shaped,Wireless,No,350,Estimated
 214,CORSAIR_VIRTUOSOPRO,64,24,Virtuoso Pro,Corsair Virtuoso Pro,2023,,Active,Gaming,Open Back,Dynamic,50,32,109,No,No,,,"Open-back, graphene drivers",,Over-Ear,150,V-Shaped,3.5mm,No,340,Estimated
 215,CORSAIR_HS80,65,24,HS80 RGB Wireless,Corsair HS80 RGB Wireless,2021,,Active,Gaming,Closed Back,Dynamic,50,32,100,Yes,No,,,Mid-tier wireless gaming headset,,Over-Ear,100,V-Shaped,Wireless,No,333,Estimated
 216,ASUS_DELTAS,66,25,ROG Delta S,ASUS ROG Delta S,2021,,Active,Gaming,Closed Back,Dynamic,40,32,108,No,No,,,"USB-C, quad-DAC",,Over-Ear,100,V-Shaped,USB-C,Yes,320,Estimated
-217,ASUS_DELTA2,66,25,ROG Delta II,ASUS ROG Delta II,2025,,Active,Gaming,Closed Back,Dynamic,40,32,108,Yes,No,,,Updated USB-C gaming headset,,Over-Ear,150,V-Shaped,Wireless,No,320,Estimated
+217,ASUS_DELTA2,66,25,ROG Delta II,ASUS ROG Delta II,2025,,Active,Gaming,Closed Back,Dynamic,50,32,108,Yes,No,,,Updated USB-C gaming headset,,Over-Ear,230,V-Shaped,Wireless,No,320,Estimated
 218,ABYSS_AB1266,67,26,AB-1266,Abyss AB-1266,2013,,Active,Headphone,Open Back,Planar Magnetic,60,42,88,No,No,,,Reference flagship planar; later revised as Phi and Phi TC,,Over-Ear,5000,Neutral,mini-XLR,Yes,480,Estimated
 219,ABYSS_DIANA,68,26,Diana,Abyss Diana,2017,,Active,Headphone,Open Back,Planar Magnetic,60,42,88,No,No,,ABYSS_DIANAV2,Portable-focused planar flagship,,Over-Ear,2500,Neutral,mini-XLR,Yes,330,Estimated
 220,ABYSS_DIANAV2,68,26,Diana V2,Abyss Diana V2,2020,,Active,Headphone,Open Back,Planar Magnetic,60,42,88,No,No,ABYSS_DIANA,,Refined Diana with updated tuning,,Over-Ear,3000,Neutral,mini-XLR,Yes,330,Estimated
@@ -245,7 +245,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 244,BO_HX,80,35,Beoplay HX,Bang & Olufsen Beoplay HX,2021,,Active,Headphone,Closed Back,Dynamic,40,18,98,Yes,Yes,,,Flagship wireless ANC,,Over-Ear,490,Warm,Wireless,No,371,Estimated
 245,BO_H100,80,35,Beoplay H100,Bang & Olufsen Beoplay H100,2024,,Active,Headphone,Closed Back,Dynamic,40,18,98,Yes,Yes,,,Luxury flagship,,Over-Ear,850,Warm,Wireless,No,421,Estimated
 246,BO_H6,80,35,Beoplay H6,Bang & Olufsen Beoplay H6,2013,,Discontinued,Headphone,Closed Back,Dynamic,40,25,104,No,No,,,Premium leather over-ear,,On-Ear,400,V-Shaped,3.5mm,No,235,Estimated
-247,SONOS_ACE,81,36,Ace,Sonos Ace,2024,,Active,Headphone,Closed Back,Dynamic,40,32,100,Yes,Yes,,,First Sonos headphone,,Over-Ear,449,V-Shaped,Wireless,No,312,Estimated
+247,SONOS_ACE,81,36,Ace,Sonos Ace,2024,,Active,Headphone,Closed Back,Dynamic,40,32,100,Yes,Yes,,SONOS_ACEULTRA,First Sonos headphone,,Over-Ear,449,V-Shaped,Wireless,No,312,Estimated
 248,MARSHALL_MONITOR2,82,37,Monitor II ANC,Marshall Monitor II ANC,2020,,Active,Headphone,Closed Back,Dynamic,40,32,96,Yes,Yes,,,First ANC Marshall headphone,,Over-Ear,280,Warm,Wireless,No,165,Estimated
 249,MARSHALL_MAJOR4,82,37,Major IV,Marshall Major IV,2021,,Active,Headphone,Closed Back,Dynamic,40,64,103,Yes,No,,,Adds wireless charging to Major III,,On-Ear,100,V-Shaped,Wireless,No,163,Estimated
 250,MARSHALL_MAJOR5,82,37,Major V,Marshall Major V,2024,,Active,Headphone,Closed Back,Dynamic,40,64,103,Yes,No,,,Extended battery life over Major IV,,On-Ear,100,V-Shaped,Wireless,No,163,Estimated
@@ -295,7 +295,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 294,SONY_CH520,94,1,WH-CH520,Sony WH-CH520,2023,,Active,Headphone,Closed Back,Dynamic,30,32,100,Yes,No,,,Updated entry wireless,,On-Ear,60,V-Shaped,Wireless,No,132,Estimated
 295,SONY_CH700N,94,1,WH-CH700N,Sony WH-CH700N,2018,,Discontinued,Headphone,Closed Back,Dynamic,40,48,100,Yes,Yes,,SONY_CH710N,Budget ANC wireless,,Over-Ear,148,V-Shaped,Wireless,No,235,Estimated
 296,SONY_CH710N,94,1,WH-CH710N,Sony WH-CH710N,2020,,Discontinued,Headphone,Closed Back,Dynamic,30,48,100,Yes,Yes,SONY_CH700N,SONY_CH720N,Successor to WH-CH700N,,Over-Ear,80,V-Shaped,Wireless,No,192,Estimated
-297,SONY_CH720N,94,1,WH-CH720N,Sony WH-CH720N,2023,,Active,Headphone,Closed Back,Dynamic,30,48,100,Yes,Yes,SONY_CH710N,,Lightweight budget ANC,,Over-Ear,150,V-Shaped,Wireless,No,192,Estimated
+297,SONY_CH720N,94,1,WH-CH720N,Sony WH-CH720N,2023,,Active,Headphone,Closed Back,Dynamic,30,48,100,Yes,Yes,SONY_CH710N,SONY_CH730N,Lightweight budget ANC,,Over-Ear,150,V-Shaped,Wireless,No,192,Estimated
 298,ATECH_A550Z,95,4,ATH-A550Z,Audio-Technica ATH-A550Z,2014,,Active,Headphone,Closed Back,Dynamic,53,44,99,No,No,,,Entry-level A-series closed portable,,Over-Ear,300,Warm,A2DC,Yes,265,Estimated
 299,ATECH_A990Z,95,4,ATH-A990Z,Audio-Technica ATH-A990Z,2014,,Active,Headphone,Closed Back,Dynamic,53,44,99,No,No,,,"Art Monitor, D.A.D.S.",,Over-Ear,450,Warm,A2DC,Yes,270,Estimated
 300,ATECH_A1000Z,95,4,ATH-A1000Z,Audio-Technica ATH-A1000Z,2014,,Active,Headphone,Closed Back,Dynamic,53,44,101,No,No,,,Higher-tier A-series closed portable,,Over-Ear,600,Warm,A2DC,Yes,275,Estimated
@@ -377,7 +377,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 376,GRADO_PS2000E,102,12,PS2000e,Grado PS2000e,2017,,Active,Headphone,Open Back,Dynamic,44,32,99,No,No,,,Statement flagship,,On-Ear,2995,Neutral Bright,3.5mm,No,450,Estimated
 377,MEZE_99NOIR,45,13,99 Classics Noir,Meze 99 Classics Noir,2017,,Active,Headphone,Closed Back,Dynamic,40,32,103,No,No,,,All-black variant w/ tuning tweak,,Over-Ear,350,Warm,3.5mm,Yes,260,Estimated
 378,MEZE_109PRODESC,45,13,109 Pro Descenso,Meze 109 Pro Descenso,2024,,Active,Headphone,Open Back,Dynamic,50,40,112,No,No,,,Studio-tuned dynamic reference,,Over-Ear,1099,Warm,3.5mm,Yes,380,Estimated
-379,MEZE_EMPYREAN2,46,13,Empyrean II,Meze Empyrean II,2024,,Active,Headphone,Open Back,Planar Magnetic,88,31.6,101,No,No,MEZE_EMPYREAN,,Updated flagship isodynamic hybrid,,Over-Ear,4000,Warm,mini-XLR,Yes,430,Verified
+379,MEZE_EMPYREAN2,46,13,Empyrean II,Meze Empyrean II,2024,,Active,Headphone,Open Back,Planar Magnetic,88,31.6,101,No,No,MEZE_EMPYREAN,,Updated flagship isodynamic hybrid,,Over-Ear,2999,Warm,mini-XLR,Yes,430,Verified
 380,MEZE_LIRICII,46,13,Liric II,Meze Liric II,2024,,Active,Headphone,Closed Back,Planar Magnetic,88,31.6,102,No,No,,,Updated closed-back planar,,Over-Ear,2000,Warm Neutral,3.5mm,Yes,333,Verified
 381,BW_P3,39,11,P3,Bowers & Wilkins P3,2011,,Discontinued,Headphone,Closed Back,Dynamic,40,32,106,No,No,,,Compact portable on-ear,,On-Ear,200,Warm,3.5mm,No,138,Estimated
 382,BW_P5S2,39,11,P5 Series 2,Bowers & Wilkins P5 Series 2,2014,,Discontinued,Headphone,Closed Back,Dynamic,40,32,105,No,No,BW_P5,,Refined P5,,On-Ear,350,Warm,3.5mm,No,215,Estimated
@@ -402,7 +402,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 401,LOGI_GPROXWL,60,21,G Pro X Wireless,Logitech G Pro X Wireless,2020,,Active,Gaming,Closed Back,Dynamic,50,35,91,Yes,No,,,Wireless version of G Pro X,,Over-Ear,200,V-Shaped,Wireless,No,320,Estimated
 402,CORSAIR_VOID,65,24,Void RGB Elite Wireless,Corsair Void RGB Elite Wireless,2019,,Active,Gaming,Closed Back,Dynamic,50,32,103,Yes,No,,,Mid-tier wireless gaming headset,,Over-Ear,100,V-Shaped,Wireless,No,348,Estimated
 403,TB_STEALTH600G2,63,23,Stealth 600 Gen 2,Turtle Beach Stealth 600 Gen 2,2020,,Active,Gaming,Closed Back,Dynamic,50,32,95,Yes,No,,,Budget wireless gaming headset,,Over-Ear,100,V-Shaped,Wireless,No,290,Estimated
-404,TB_STEALTHPRO2,63,23,Stealth Pro II,Turtle Beach Stealth Pro II,2025,,Active,Gaming,Closed Back,Dynamic,50,32,95,Yes,Yes,TB_STEALTHPRO,,Flagship multi-platform wireless,,Over-Ear,250,V-Shaped,Wireless,No,380,Estimated
+404,TB_STEALTHPRO2,63,23,Stealth Pro II,Turtle Beach Stealth Pro II,2025,,Active,Gaming,Closed Back,Dynamic,60,32,95,Yes,Yes,TB_STEALTHPRO,,Flagship multi-platform wireless,,Over-Ear,250,V-Shaped,Wireless,No,393,Estimated
 405,BO_H4,80,35,Beoplay H4,Bang & Olufsen Beoplay H4,2017,,Discontinued,Headphone,Closed Back,Dynamic,40,32,104,Yes,No,,,Entry-level wireless over-ear,,On-Ear,300,V-Shaped,Wireless,No,235,Estimated
 406,BO_H9,80,35,Beoplay H9,Bang & Olufsen Beoplay H9,2017,,Discontinued,Headphone,Closed Back,Dynamic,40,32,102,Yes,Yes,,,Premium ANC over-ear,,On-Ear,500,V-Shaped,Wireless,No,250,Estimated
 407,BO_PORTAL,105,35,Beoplay Portal,Bang & Olufsen Beoplay Portal,2021,,Active,Gaming,Closed Back,Dynamic,40,32,98,Yes,Yes,,,Gaming/lifestyle hybrid,,Over-Ear,500,Warm,Wireless,No,260,Estimated
@@ -440,7 +440,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 439,ANKER_LIFEQ20,86,40,Life Q20,Anker Soundcore Life Q20,2019,,Active,Headphone,Closed Back,Dynamic,40,32,100,Yes,Yes,,,Entry-level ANC wireless,,Over-Ear,40,V-Shaped,Wireless,No,253,Estimated
 440,TECH_EAHA800M2,87,41,EAH-A800M2,Technics EAH-A800M2,2025,,Active,Headphone,Closed Back,Dynamic,40,32,100,Yes,Yes,TECH_EAHA800,,Updated flagship ANC,,Over-Ear,380,V-Shaped,Wireless,No,314,Estimated
 441,RAZER_KRAKENV4,59,20,Kraken V4,Razer Kraken V4,2025,,Active,Gaming,Closed Back,Dynamic,50,32,109,Yes,No,,,Wireless successor to Kraken V3,,Over-Ear,150,V-Shaped,Wireless,No,320,Estimated
-442,RAZER_BLACKSHARKV3,58,20,BlackShark V3,Razer BlackShark V3,2025,,Active,Gaming,Closed Back,Dynamic,50,32,100,No,No,,,Wired successor to BlackShark V2,,Over-Ear,150,V-Shaped,3.5mm,No,280,Estimated
+442,RAZER_BLACKSHARKV3,58,20,BlackShark V3,Razer BlackShark V3,2025,,Active,Gaming,Closed Back,Dynamic,50,32,100,Yes,No,,,Wireless 2.4GHz + Bluetooth + USB; 70 hr battery,,Over-Ear,150,V-Shaped,Wireless,No,270,Estimated
 443,STEEL_NOVA5X,55,18,Arctis Nova 5X,SteelSeries Arctis Nova 5X,2024,,Active,Gaming,Closed Back,Dynamic,40,32,98,Yes,No,,,Xbox-focused Nova 5,,Over-Ear,130,V-Shaped,Wireless,No,275,Estimated
 444,LOGI_G935,61,21,G935,Logitech G935,2019,,Active,Gaming,Closed Back,Dynamic,40,39,107,Yes,No,,,Wireless RGB gaming headset,,Over-Ear,170,V-Shaped,Wireless,No,300,Estimated
 445,ASTRO_A40,62,22,A40 TR Gen 2,Astro A40 TR (Gen 2),2019,,Active,Gaming,Open Back,Dynamic,40,48,118,No,No,,,Updated modular esports headset,,Over-Ear,130,V-Shaped,3.5mm,No,368,Estimated
@@ -525,7 +525,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 524,ABYSS_DIANATC,129,26,Diana TC,Abyss Diana TC,2021,,Active,Headphone,Open Back,Planar Magnetic,60,46,90,No,No,,,Diana with TC driver tech,,Over-Ear,4000,Neutral,mini-XLR,Yes,350,Estimated
 525,ABYSS_DIANAMR,68,26,Diana MR,Abyss Diana MR,2023,,Active,Headphone,Open Back,Planar Magnetic,60,42,91,No,No,,,Diana variant with magnesium ring driver,,Over-Ear,4000,Neutral,mini-XLR,Yes,350,Estimated
 526,SONY_MDRMA900,128,1,MDR-MA900,Sony MDR-MA900,2012,,Discontinued,Headphone,Open Back,Dynamic,70,12,103,No,No,,,Lightweight 70mm open-back,,Over-Ear,250,Neutral,3.5mm,No,260,Estimated
-527,SONY_MDRMV1,128,1,MDR-MV1,Sony MDR-MV1,2023,,Active,Studio,Open Back,Dynamic,40,24,100,No,No,,,Open-back studio reference,,Over-Ear,300,Neutral,3.5mm/6.35mm,No,223,Estimated
+527,SONY_MDRMV1,128,1,MDR-MV1,Sony MDR-MV1,2023,,Active,Studio,Open Back,Dynamic,40,24,100,No,No,,,Open-back studio reference,,Over-Ear,399,Neutral,3.5mm/6.35mm,No,223,Estimated
 528,SONY_MDRM1,128,1,MDR-M1,Sony MDR-M1,2024,,Active,Studio,Closed Back,Dynamic,40,50,102,No,No,,,Modern studio monitor,,Over-Ear,300,Neutral,3.5mm/6.35mm,No,216,Estimated
 529,AUDEZE_LCD24,23,8,LCD-24,Audeze LCD-24 (Anniversary),2023,,Active,Headphone,Open Back,Planar Magnetic,106,70,101,No,No,,,Limited anniversary LCD,,Over-Ear,2999,Warm,Dual mini-XLR,Yes,600,Estimated
 530,AUDEZE_PENROSE,25,8,Penrose,Audeze Penrose,2020,,Discontinued,Gaming,Closed Back,Planar Magnetic,90,32,111,Yes,No,,,Wireless gaming predecessor to Maxwell,,Over-Ear,300,Warm,Wireless,No,345,Estimated
@@ -582,9 +582,9 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 581,SENDY_PEACOCK,148,55,Peacock,Sendy Audio Peacock,2021,,Active,Headphone,Open Back,Planar Magnetic,97,50,94,No,No,,,Four-coil 88mm planar flagship,,Over-Ear,400,Warm,Dual 3.5mm,Yes,490,Estimated
 582,SENDY_APOLLO,148,55,Apollo,Sendy Audio Apollo,2023,,Active,Headphone,Open Back,Planar Magnetic,97,32,96,No,No,,,Flagship-tier planar,,Over-Ear,350,Warm,Dual 3.5mm,Yes,380,Estimated
 583,FIIO_FT3,149,56,FT3,FiiO FT3,2023,,Active,Headphone,Open Back,Dynamic,50,64,110,No,No,,,60mm dynamic open-back,,Over-Ear,220,Neutral,4.4mm Pentaconn,Yes,365,Estimated
-584,FIIO_FT5,149,56,FT5,FiiO FT5,2024,,Active,Headphone,Open Back,Planar Magnetic,90,32,100,No,No,,,Value planar flagship,,Over-Ear,350,Neutral,4.4mm Pentaconn,Yes,390,Estimated
-585,FIIO_FT1,149,56,FT1,FiiO FT1,2024,,Active,Headphone,Closed Back,Dynamic,50,64,97,No,No,,,Debut dynamic-driver headphone from FiiO,,Over-Ear,80,Neutral,3.5mm,Yes,345,Estimated
-586,FIIO_FT1PRO,149,56,FT1 Pro,FiiO FT1 Pro,2025,,Active,Headphone,Open Back,Planar Magnetic,50,32,98,No,No,,,Planar-driver update to FT1,,Over-Ear,130,Neutral,3.5mm,Yes,260,Estimated
+584,FIIO_FT5,149,56,FT5,FiiO FT5,2023,,Active,Headphone,Open Back,Planar Magnetic,90,32,100,No,No,,FIIO_FT15,Value planar flagship,,Over-Ear,350,Neutral,4.4mm Pentaconn,Yes,390,Estimated
+585,FIIO_FT1,149,56,FT1,FiiO FT1,2024,,Active,Headphone,Closed Back,Dynamic,50,64,97,No,No,,,Debut dynamic-driver headphone from FiiO,,Over-Ear,149,Neutral,3.5mm,Yes,345,Estimated
+586,FIIO_FT1PRO,149,56,FT1 Pro,FiiO FT1 Pro,2025,,Active,Headphone,Open Back,Planar Magnetic,50,32,98,No,No,,,Planar-driver update to FT1,,Over-Ear,199,Neutral,3.5mm,Yes,260,Estimated
 587,SPIRITTORINO_SUPER,150,57,Super Leggera,Spirit Torino Super Leggera,2019,,Active,Headphone,Open Back,Dynamic,40,32,100,No,No,,,Hand-built Italian flagship,,Over-Ear,900,Warm,3.5mm,Yes,285,Estimated
 588,SPIRITTORINO_RADIANTE,150,57,Radiante,Spirit Torino Radiante,2021,,Active,Headphone,Closed Back,Dynamic,40,16,98,No,No,,,Boutique Italian dynamic reference,,Over-Ear,1200,Warm,mini-XLR,Yes,295,Estimated
 589,WARWICK_SONOMA,151,58,Sonoma Model One,Warwick Acoustics Sonoma Model One,2017,,Active,Headphone,Open Back,Electrostatic,,,,No,No,,,Electrostatic system w/ amp/DAC,,Over-Ear,6000,Neutral,Electrostatic,No,380,Estimated
@@ -595,19 +595,19 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 594,TA_SOLITAIRE_T,153,60,Solitaire T,T+A Solitaire T,2023,,Active,Headphone,Closed Back,Dynamic,45,40,92,Yes,Yes,,,Wireless ANC,,Over-Ear,2000,Neutral,Wireless,Yes,350,Estimated
 595,HEDD_HEDDPHONE,154,61,HEDDphone,HEDD Audio HEDDphone,2020,,Discontinued,Studio,Open Back,AMT,,42,87,No,No,,HEDD_HEDDPHONE2,World's first full-range AMT (Air Motion Transformer) headphone,,Over-Ear,1900,Neutral,mini-XLR,Yes,718,Estimated
 596,HEDD_HEDDPHONE2,154,61,HEDDphone TWO,HEDD Audio HEDDphone TWO,2023,,Active,Studio,Open Back,AMT,,35,92,No,No,HEDD_HEDDPHONE,,"AMT driver, improved comfort",,Over-Ear,1500,Neutral,mini-XLR,Yes,700,Estimated
-597,HEDD_HEDDPHONED1,154,61,HEDDphone D1,HEDD Audio HEDDphone D1,2025,,Active,Studio,Open Back,Dynamic,,35,92,No,No,,,"50mm TPCD dynamic driver, $799",,Over-Ear,800,Neutral,mini-XLR,Yes,450,Estimated
-598,GRELL_OAE2,155,62,OAE2,Grell Audio OAE2,2026,,Active,Headphone,Open Back,Dynamic,40,32,97,No,No,,,"40mm bio-cellulose, angled OAE drivers, $599",,Over-Ear,599,Neutral,3.5mm,Yes,380,Estimated
+597,HEDD_HEDDPHONED1,154,61,HEDDphone D1,HEDD Audio HEDDphone D1,2025,,Active,Studio,Open Back,Dynamic,50,32,100,No,No,,,"50mm TPCD dynamic driver, $799",,Over-Ear,800,Neutral,mini-XLR,Yes,350,Estimated
+598,GRELL_OAE2,155,62,OAE2,Grell Audio OAE2,2026,,Active,Headphone,Open Back,Dynamic,40,38,100,No,No,,,"40mm bio-cellulose, angled OAE drivers, $599",,Over-Ear,599,Neutral,3.5mm,Yes,378,Estimated
 599,OLLO_S4X,156,63,S4X,Ollo Audio S4X,2021,,Active,Studio,Closed Back,Dynamic,40,32,110,No,No,,,Mixing-focused studio monitor,,Over-Ear,399,Neutral,3.5mm,Yes,319,Verified
 600,OLLO_S5X,156,63,S5X,Ollo Audio S5X,2022,,Active,Studio,Open Back,Dynamic,40,32,110,No,No,,,Higher-tier mixing monitor,,Over-Ear,399,Neutral,3.5mm,Yes,319,Verified
 601,OLLO_X1,157,63,X1,Ollo Audio X1,2023,,Active,Studio,Open Back,Dynamic,40,32,104,No,No,,,Reference open-back,,Over-Ear,299,Neutral,3.5mm,Yes,282,Verified
 602,HIFIMAN_HE600,27,9,HE600,HiFiMan HE600,2025,,Active,Headphone,Open Back,Planar Magnetic,90,50,92,No,No,,,"Ultra-thin diaphragm, $799",,Over-Ear,599,Neutral,Dual 3.5mm,Yes,480,Estimated
-603,HIFIMAN_EDITIONXV,28,9,Edition XV,HiFiMan Edition XV,2025,,Active,Headphone,Open Back,Planar Magnetic,90,35,103,No,No,,,Latest Edition-series flagship,,Over-Ear,1799,Neutral,Dual 3.5mm,Yes,450,Estimated
+603,HIFIMAN_EDITIONXV,28,9,Edition XV,HiFiMan Edition XV,2025,,Active,Headphone,Open Back,Planar Magnetic,90,35,103,No,No,,,Edition-series planar with NEO supernano diaphragm; sits above Edition XS,,Over-Ear,399,Neutral,Dual 3.5mm,Yes,450,Estimated
 604,MOONDROP_HORIZON,146,53,Horizon,Moondrop Horizon,2025,,Active,Headphone,Open Back,Dynamic,40,32,100,No,No,,,"Dynamic driver, low-distortion",,Over-Ear,80,Neutral,Dual 3.5mm,Yes,420,Estimated
 605,MOONDROP_EDGE,158,53,Edge,Moondrop Edge,2024,,Active,Headphone,Closed Back,Dynamic,40,32,100,Yes,Yes,,,First Moondrop over-ear wireless ANC,,Over-Ear,150,Neutral,Wireless,No,300,Estimated
 606,MOONDROP_OLDFASHIONED,159,53,Old Fashioned,Moondrop Old Fashioned,2025,,Active,Headphone,Open Back,Dynamic,40,60,96,No,No,,,"$25 retro on-ear, 40mm driver",,Over-Ear,219,Neutral,3.5mm,Yes,320,Estimated
-607,AUDEZE_LCDS20,23,8,LCD-S20,Audeze LCD-S20,2025,,Active,Headphone,Open Back,Planar Magnetic,90,14,90,No,No,,,"Accessible LCD line w/ SLAM, $499",,Over-Ear,499,Warm,3.5mm,Yes,480,Estimated
+607,AUDEZE_LCDS20,23,8,LCD-S20,Audeze LCD-S20,2025,,Active,Headphone,Closed Back,Planar Magnetic,90,14,90,No,No,,,Closed-back planar with SLAM; accessible LCD entry,,Over-Ear,499,Warm,3.5mm,Yes,480,Estimated
 608,SENN_HD480PRO,115,2,HD 480 Pro,Sennheiser HD 480 Pro,2026,,Active,Studio,Closed Back,Dynamic,38,120,108,No,No,,,"Closed studio, flexible cable",,Over-Ear,399,Neutral,3.5mm,Yes,290,Estimated
-609,GRADO_S550,43,12,Signature S550,Grado Signature S550,2026,,Active,Headphone,Open Back,Dynamic,44,32,99,No,No,,,Debuted CanJam NYC 2026,,On-Ear,995,Neutral Bright,3.5mm,No,380,Estimated
+609,GRADO_S550,225,12,Signature S550,Grado Signature S550,2026,,Active,Headphone,Open Back,Dynamic,50,32,99,No,No,,,50mm S2 driver; debuted at CanJam NYC 2026,,Over-Ear,995,Neutral Bright,3.5mm,Yes,335,Estimated
 610,SENN_HD490PRO,4,2,HD 490 PRO,Sennheiser HD 490 PRO,2024,,Active,Studio,Open Back,Dynamic,38,130,96,No,No,,,Open-frame architecture; two swappable pad sets for mixing vs producing,,Over-Ear,400,Neutral,Sennheiser 2-pin,Yes,240,Verified
 611,AKG_K872,15,5,K872,AKG K872,2016,,Active,Studio,Closed Back,Dynamic,53,36,110,No,No,,,Flagship closed-back; 53mm 1.5 Tesla drivers,,Over-Ear,1500,Analytical,3.5mm,Yes,340,Verified
 612,AKG_K175,97,5,K175,AKG K175,2018,,Active,Studio,Closed Back,Dynamic,40,32,109,No,No,,,On-ear foldable; road-tough design,,On-Ear,150,Neutral,3.5mm,No,168,Estimated
@@ -646,7 +646,7 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 645,CREATIVE_AVLIVE2,169,71,Aurvana Live! 2,Creative Aurvana Live! 2,2012,,Discontinued,Headphone,Closed Back,Dynamic,40,32,103,No,No,CREATIVE_AVLIVE,CREATIVE_SXFLAIR,Updated Aurvana Live!,,On-Ear,80,V-Shaped,3.5mm,No,210,Estimated
 646,CREATIVE_SXFLAIR,169,71,SXFI Air,Creative SXFI Air,2019,,Active,Headphone,Closed Back,Dynamic,40,32,100,Yes,No,,,Super X-Fi holographic audio; built-in DAC,,Over-Ear,99,V-Shaped,Wireless,No,300,Estimated
 647,RODE_NTH100,170,72,NTH-100,Rode NTH-100,2022,,Active,Studio,Closed Back,Dynamic,40,32,96,No,No,,,40mm reference closed-back; rotating earcups; detachable cable,,Over-Ear,150,Neutral,3.5mm,Yes,328,Estimated
-648,KLIPSCH_HP3,171,73,Heritage HP-3,Klipsch Heritage HP-3,2017,,Active,Headphone,Open Back,Dynamic,52,50,99,No,No,,,Walnut or cherry wood; 52mm driver; heritage aesthetic,,Over-Ear,1199,Bassy,mini-XLR,Yes,450,Estimated
+648,KLIPSCH_HP3,171,73,Heritage HP-3,Klipsch Heritage HP-3,2017,,Active,Headphone,Semi-Open,Dynamic,52,25,98,No,No,,,Walnut or cherry wood; 52mm driver; heritage aesthetic,,Over-Ear,1199,Bassy,mini-XLR,Yes,440,Estimated
 649,KLIPSCH_REFONE,172,73,Reference ONE,Klipsch Reference ONE,2017,,Active,Headphone,Closed Back,Dynamic,40,26,114,No,No,,,Oval ear design; oval-shaped 40mm driver,,On-Ear,199,Bassy,3.5mm,No,280,Estimated
 650,RAAL_SR1A,173,74,SR1a,RAAL SR1a,2019,,Active,Headphone,Open Back,Ribbon,,,,No,No,,,True ribbon driver headphone; requires interface box; speaker-like sound,,Over-Ear,3500,Analytical,Electrostatic,No,150,Estimated
 651,RAAL_CA1A,173,74,CA1a,RAAL CA1a,2022,,Active,Headphone,Open Back,Ribbon,,,,No,No,,,CA version of SR1a; closed-able with included attachment,,Over-Ear,3800,Analytical,Electrostatic,No,450,Estimated
@@ -894,3 +894,46 @@ id,product_id,family_id,manufacturer_id,model_name,full_name,release_year,discon
 893,GRADO_GH3,213,12,GH3,Grado GH3,2018,,Discontinued,Headphone,Open Back,Dynamic,44,32,99,No,No,,,Heritage Series 3; Norwegian pine; on-ear S-cushions,,On-Ear,250,Neutral Bright,3.5mm,No,380,Estimated
 894,GRADO_GH4,213,12,GH4,Grado GH4,2018,,Discontinued,Headphone,Open Back,Dynamic,44,32,99,No,No,GRADO_GH2,,Heritage Series 4; Norwegian pine full-size; successor to GH2 line,,On-Ear,300,Neutral Bright,3.5mm,No,240,Estimated
 895,ZMF_TESSIDERA,216,27,Tessidera,ZMF Tessidera,2025,,Active,Headphone,Open Back,Planar Magnetic,90,35,96,No,No,,,First ZMF planar with 1-micron diaphragm; CAMS magnet system,,Over-Ear,2500,Warm,mini-XLR,Yes,480,Estimated
+896,APPLE_AIRPODSMAX2,50,15,AirPods Max 2,Apple AirPods Max 2,2026,,Active,Headphone,Closed Back,Dynamic,,,,Yes,Yes,APPLE_AIRPODSMAXUSBC,,H2 chip; lossless wired audio over USB-C,2026-12-31,Over-Ear,549,,Wireless,No,386,Estimated
+897,SONY_1000XCOLLEXION,1,1,1000X The ColleXion,Sony 1000X The ColleXion,2026,,Active,Headphone,Closed Back,Dynamic,30,48,,Yes,Yes,,,"Luxury tenth-anniversary 1000X; metal build, unidirectional carbon driver",2026-12-31,Over-Ear,650,,Wireless,No,320,Estimated
+898,SONY_CH730N,94,1,WH-CH730N,Sony WH-CH730N,2026,,Active,Headphone,Closed Back,Dynamic,30,,,Yes,Yes,SONY_CH720N,,Lightweight budget ANC; launched September 2026,2026-12-31,Over-Ear,,,Wireless,No,207,Estimated
+899,BOSE_QCHP2,21,7,QuietComfort Headphones (2nd Gen),Bose QuietComfort Headphones (2nd Gen),2026,,Active,Headphone,Closed Back,Dynamic,,,,Yes,Yes,BOSE_QCHP,,Adds lossless wired audio over USB-C,2026-12-31,Over-Ear,359,,Wireless,No,,Estimated
+900,BEATS_360,217,16,360,Beats 360,2026,,Active,Headphone,Closed Back,Dynamic,,,,Yes,Yes,BEATS_STUDIOPRO,,2026 flagship; redesign of Studio Pro,2026-12-31,Over-Ear,350,,Wireless,No,,Estimated
+901,SONOS_ACEULTRA,81,36,Ace Ultra,Sonos Ace Ultra,2026,,Active,Headphone,Closed Back,Dynamic,,,,Yes,Yes,SONOS_ACE,,Second-generation Ace; Dolby Atmos and detailed EQ,2026-12-31,Over-Ear,449,,Wireless,No,,Estimated
+902,TECH_EAHA1000,87,41,EAH-A1000,Technics EAH-A1000,2026,,Active,Headphone,Closed Back,Dynamic,40,,,Yes,Yes,,,Magnetic Fluid Driver with carbon-fiber diaphragm; flagship above the A800,2026-12-31,Over-Ear,450,,Wireless,No,306,Estimated
+903,SKULL_CRUSHER1080,85,39,Crusher 1080 ANC,Skullcandy Crusher 1080 ANC,2026,,Active,Headphone,Closed Back,Dynamic,,,,Yes,Yes,,,Adjustable sensory bass; licensed Bose QuietControl ANC,2026-12-31,Over-Ear,280,,Wireless,No,,Estimated
+904,FIIO_EH13,218,56,EH13,FiiO EH13,2026,,Active,Headphone,Closed Back,Dynamic,40,,,Yes,Yes,,,Budget ANC with LDAC; up to 45 hr with ANC,2026-12-31,Over-Ear,50,,Wireless,No,,Estimated
+905,FIIO_FT15,149,56,FT15,FiiO FT15,2026,,Active,Headphone,Open Back,Planar Magnetic,101,24,95,No,No,FIIO_FT5,,101mm planar; successor to FT5,2026-12-31,Over-Ear,500,,,,425,Estimated
+906,FIIO_JT9,219,56,JadeAudio JT9,FiiO JadeAudio JT9,2026,,Active,Headphone,Open Back,Planar Magnetic,95,20,95,No,No,,,95x86mm planar; value line,2026-12-31,Over-Ear,160,,,,365,Estimated
+907,FIIO_SNOWSKYNATURE,220,56,Snowsky Nature,FiiO Snowsky Nature,2026,,Active,Headphone,Closed Back,Dynamic,50,,,No,No,,,Budget wired closed-back,2026-12-31,Over-Ear,39,,,,,Estimated
+908,AUNE_AR3000,221,95,AR3000,Aune Audio AR3000,2026,,Active,Headphone,Open Back,Dynamic,,,,No,No,,,Value open-back,2026-12-31,Over-Ear,249,,,,300,Estimated
+909,AUNE_AR9000,221,95,AR9000,Aune Audio AR9000,2026,,Active,Headphone,Open Back,Dynamic,50,45,106,No,No,,,Carbon-fiber dynamic driver; sensitivity published as 106 dB/V,2026-12-31,Over-Ear,1399,,,,430,Estimated
+910,MEZE_STRADA,222,13,Strada,Meze Strada,2026,,Active,Headphone,Closed Back,Dynamic,50,40,111,No,No,,,Liric-style chassis with 109 Pro driver retuned for closed-back; Macassar ebony cups,2026-12-31,Over-Ear,799,,Dual 3.5mm,Yes,330,Verified
+911,MEZE_ARTA,46,13,Arta,Meze Arta,2026,,Active,Headphone,Open Back,Planar Magnetic,102,225,98,No,No,,,"Rinaro MZ5 high-impedance isodynamic driver, 102x73mm",2026-12-31,Over-Ear,6000,,,,495,Verified
+912,MEZE_99CLASSICS2,45,13,99 Classics 2nd Gen,Meze 99 Classics 2nd Gen,2025,,Active,Headphone,Closed Back,Dynamic,40,16,,No,No,MEZE_99CLASSICS,,Second generation of the 99 Classics,2026-12-31,Over-Ear,349,,,,290,Estimated
+913,HIFIMAN_HE6REMASTERED,27,9,HE6 Remastered,HiFiMan HE6 Remastered,2026,,Active,Headphone,Open Back,Planar Magnetic,,50,83.5,No,No,HIFIMAN_HE6SE,,Modern rebuild of the original HE-6; needs serious amplification,2026-12-31,Over-Ear,1899,,3.5mm,,522,Estimated
+914,HIFIMAN_ARYAWIFI,30,9,Arya WiFi,HiFiMan Arya WiFi,2026,,Active,Headphone,Open Back,Planar Magnetic,,,,Yes,No,,,Wi-Fi streaming version of the Arya,2026-12-31,Over-Ear,1449,,Wireless,No,,Estimated
+915,HIFIMAN_HE1000WIFI,27,9,HE1000 WiFi,HiFiMan HE1000 WiFi,2026,,Active,Headphone,Open Back,Planar Magnetic,,,,Yes,No,,,Wi-Fi streaming version of the HE1000,2026-12-31,Over-Ear,,,Wireless,No,,Estimated
+916,DCA_AEONCORE,47,14,Aeon Core,Dan Clark Audio Aeon Core,2026,,Active,Headphone,Closed Back,Planar Magnetic,62,17,97,No,No,,,62x34mm planar; manufacturer rates sensitivity at about 97 dB/mW,2026-12-31,Over-Ear,899,,,,440,Estimated
+917,AUDEZE_MM520,24,8,MM-520,Audeze MM-520,2026,,Active,Studio,Open Back,Planar Magnetic,90,18,102,No,No,AUDEZE_MM500,,Manny Marroquin studio reference with SLAM; successor to MM-500,2026-12-31,Over-Ear,1699,,,,555,Verified
+918,AUDEZE_MAXWELL2ANC,25,8,Maxwell 2 ANC,Audeze Maxwell 2 ANC,2026,,Active,Gaming,Closed Back,Planar Magnetic,,,,Yes,Yes,,,Maxwell 2 with adaptive hybrid noise cancelling; launched July 2026,2026-12-31,Over-Ear,,,Wireless,No,,Estimated
+919,AUSTRIAN_THEARRANGER,144,51,The Arranger,Austrian Audio The Arranger,2026,,Active,Headphone,Open Back,Dynamic,44,25,110,No,No,,,DLC-coated 44mm driver; sensitivity published as 110 dB SPL/V,2026-12-31,Over-Ear,1299,,,,320,Estimated
+920,KLIPSCH_STRATOSHP2,223,73,Stratos HP-2,Klipsch Stratos HP-2,2026,,Active,Headphone,Closed Back,Dynamic,40,32,100,No,No,,,Two-way coaxial: 40mm bio-cellulose plus 10mm tweeter; US launch December 2026,2026-12-31,Over-Ear,1000,,,Yes,380,Verified
+921,KLIPSCH_STRATOSHP3,223,73,Stratos HP-3,Klipsch Stratos HP-3,2026,,Active,Headphone,Semi-Open,Dynamic,50,24,102,No,No,,,Two-way coaxial: 50mm bio-cellulose plus 10mm tweeter; US launch December 2026,2026-12-31,Over-Ear,1200,,,Yes,458,Verified
+922,ATECH_ADX7000,12,4,ATH-ADX7000,Audio-Technica ATH-ADX7000,2025,,Active,Headphone,Open Back,Dynamic,58,490,100,No,No,,,Flagship open-air; high-impedance HXDT driver,2026-12-31,Over-Ear,3499,,A2DC,Yes,275,Verified
+923,ATECH_AWX7000,13,4,ATH-AWX7000,Audio-Technica ATH-AWX7000,2026,,Active,Headphone,Closed Back,Dynamic,58,48,97,No,No,,,Flagship closed-back; Kiso cypress housings,2026-12-31,Over-Ear,3799,,A2DC,Yes,353,Verified
+924,ATECH_WP900SE,13,4,ATH-WP900SE,Audio-Technica ATH-WP900SE,2026,,Active,Headphone,Closed Back,Dynamic,,,,No,No,,,Special edition of the ATH-WP900,2026-12-31,Over-Ear,969,,,,,Estimated
+925,FINAL_DX3000CL,224,29,DX3000 CL,Final Audio DX3000 CL,2025,,Active,Headphone,Closed Back,Dynamic,40,37,96,No,No,,,Paper/carbon composite driver; very large soft pads,2026-12-31,Over-Ear,600,Bassy,,Yes,410,Verified
+926,FINAL_DX4000CL,224,29,DX4000 CL,Final Audio DX4000 CL,2026,,Active,Headphone,Closed Back,Dynamic,40,37,96,No,No,,,Paper-carbon driver with silver-coated 4.4mm cable,2026-12-31,Over-Ear,1000,,Dual 3.5mm,Yes,375,Verified
+927,FINAL_DX10000CL,224,29,DX10000 CL,Final Audio DX10000 CL,2026,,Active,Headphone,Closed Back,Dynamic,40,20,92,No,No,,,True Diamond diaphragm flagship,2026-12-31,Over-Ear,8499,,,Yes,543,Estimated
+928,GRADO_HP100SE,225,12,Signature HP100 SE,Grado Signature HP100 SE,2024,,Active,Headphone,Open Back,Dynamic,52,38,117,No,No,,,"First Signature model; machined aluminum, 52mm S driver",2026-12-31,Over-Ear,,,,Yes,,Estimated
+929,GRADO_S950,225,12,Signature S950,Grado Signature S950,2025,,Active,Headphone,Open Back,Dynamic,52,38,117,No,No,,,HP100 SE driver in Brazilian walnut housings,2026-12-31,Over-Ear,,,,Yes,,Estimated
+930,GRADO_S750,225,12,Signature S750,Grado Signature S750,2025,,Active,Headphone,Open Back,Dynamic,50,38,115,No,No,,,50mm S2 driver; all-aluminum construction,2026-12-31,Over-Ear,1695,,mini-XLR,Yes,,Estimated
+931,GRADO_S350,225,12,Signature S350,Grado Signature S350,2026,,Active,Headphone,Open Back,Dynamic,44,,,No,No,,,S150 driver with new acoustic chamber and cushions,2026-12-31,Over-Ear,695,,,,,Estimated
+932,GRADO_S150,225,12,Signature S150,Grado Signature S150,2026,,Active,Headphone,Open Back,Dynamic,44,38,104,No,No,,,"Entry Signature model; 44mm S driver, detachable cable",2026-12-31,On-Ear,295,,Dual 3.5mm,Yes,220,Verified
+933,THIEAUDIO_CYPHER,226,96,Cypher,Thieaudio Cypher,2026,,Active,Headphone,Open Back,Dynamic,50,32,,No,No,,,50mm dynamic open-back,2026-12-31,Over-Ear,399,,,,411,Estimated
+934,DUNU_MORTISE,227,97,Mortise,DUNU Mortise,2026,,Active,Headphone,Open Back,Dynamic,50,,,No,No,,,50mm carbon-fiber dynamic driver,2026-12-31,Over-Ear,430,,,,,Estimated
+935,HEDD_HEDDPHONE2GT,154,61,HEDDphone TWO GT,HEDD Audio HEDDphone TWO GT,2024,,Active,Studio,Open Back,AMT,,41,88,No,No,,,Retuned HEDDphone TWO,2026-12-31,Over-Ear,2199,,,,550,Estimated
+936,SENDY_EGRET,228,55,Egret,Sendy Audio Egret,2025,,Active,Headphone,Open Back,Planar Magnetic,98,,,No,No,,,98x84mm planar,2026-12-31,Over-Ear,799,,,,443,Estimated
+937,MOONDROP_SKYLAND,229,53,Skyland,Moondrop Skyland,2026,,Active,Headphone,Open Back,Planar Magnetic,100,,,No,No,,,100mm planar,2026-12-31,Over-Ear,800,,,,,Estimated
+938,SENN_HD400U,4,2,HD 400U,Sennheiser HD 400U,2026,,Active,Headphone,Closed Back,Dynamic,,,,No,No,,,Wired USB-C; replaces HD 400S,2026-12-31,Over-Ear,100,,USB-C,,,Estimated

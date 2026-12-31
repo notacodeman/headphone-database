@@ -2,3 +2,78 @@ source_id,product_id,source_type,title,url
 1,SONY_WH1000XM5,Official Page,Sony WH-1000XM5 Product Page,https://www.sony.com/electronics/headphones/wh-1000xm5
 2,SENN_HD600,Official Page,Sennheiser HD 600 Product Page,https://en-us.sennheiser.com/hd-600
 3,PHIL_X2HR,Official Page,Philips Fidelio X2HR Product Page,https://www.philips.com/c-p/SHX9500_10/fidelio-x2hr-over-ear-headphones
+4,SENN_MOMENTUM5,Review/Retailer/News,iFixit: Sennheiser Momentum 5,https://www.ifixit.com/Device/Sennheiser_Momentum_5
+5,AUDEZE_LCD5S,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+6,SENN_HDB630,Review/Retailer/News,SoundGuys: Momentum 5 vs HDB 630,https://www.soundguys.com/sennheiser-momentum-5-wireless-vs-sennheiser-hdb-630-158219/
+7,SENN_HD620S,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+8,GRADO_S550,Review/Retailer/News,audioXpress: Grado Signature S150 (covers S550),https://audioxpress.com/news/grado-brings-signature-driver-technology-to-s150-open-back-headphones
+9,APPLE_AIRPODSMAXUSBC,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+10,FOCAL_AZURYS,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+11,FOCAL_HADENYS,Review/Retailer/News,The Music Room: headphones worth knowing in 2026,https://tmraudio.com/blogs/the-gearhead/headphones-worth-knowing-about-in-2026
+12,DCA_E3,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+13,AUDEZE_MM100,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+14,AUDEZE_LCDX,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+15,AUDEZE_LCDS20,Review/Retailer/News,Headphone.Guru: CanJam NYC 2026,https://headphone.guru/canjam-nyc-2026-coverage-sponsored-by-noble-audio-pt2/
+16,SONY_MDRMV1,Review/Retailer/News,Headphones.com 2026 buying guide,https://headphones.com/blogs/buying-guides/hp-buying-guide
+17,GRELL_OAE2,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+18,HEDD_HEDDPHONED1,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+19,FIIO_FT1,Review/Retailer/News,Headphones.com 2026 buying guide,https://headphones.com/blogs/buying-guides/hp-buying-guide
+20,FIIO_FT1PRO,Review/Retailer/News,Headphones.com 2026 buying guide,https://headphones.com/blogs/buying-guides/hp-buying-guide
+21,FIIO_FT5,Review/Retailer/News,Gear Patrol: best wired headphones of 2026,https://www.gearpatrol.com/audio/best-wired-headphone-releases-2026-december-update/
+22,HIFIMAN_EDITIONXV,Review/Retailer/News,Headphones.com 2026 buying guide,https://headphones.com/blogs/buying-guides/hp-buying-guide
+23,ATECH_ADX5000,Review/Retailer/News,Audio46: ATH-ADX7000 vs ADX5000 vs ADX3000,https://audio46.com/collections/audio-technica/products/audio-technica-ath-adx7000-audiophile-open-air-headphones
+24,ATECH_ADX3000,Review/Retailer/News,Audio46: ATH-ADX7000 vs ADX5000 vs ADX3000,https://audio46.com/collections/audio-technica/products/audio-technica-ath-adx7000-audiophile-open-air-headphones
+25,BW_PX7S3,Review/Retailer/News,Gear Patrol: best new over-ears of 2026,https://www.gearpatrol.com/audio/best-new-over-ear-headphones-2026-november-update/
+26,MEZE_EMPYREAN2,Review/Retailer/News,Meze Audio store,https://mezeaudio.com/products/strada
+27,MEZE_105AER,Review/Retailer/News,Meze Audio store,https://mezeaudio.com/products/strada
+28,RAZER_BLACKSHARKV3,Review/Retailer/News,SpecClear: best gaming headsets 2026,https://specclear.com/best-gaming-headsets-iems-2026/
+29,RAZER_BSV3PRO,Review/Retailer/News,Tom's Hardware: best gaming headsets 2026,https://www.tomshardware.com/peripherals/gaming-headsets/best-gaming-headsets
+30,HYPERX_CLOUD3,Review/Retailer/News,Tom's Hardware: best gaming headsets 2026,https://www.tomshardware.com/peripherals/gaming-headsets/best-gaming-headsets
+31,AUDEZE_MAXWELL,Review/Retailer/News,Tom's Hardware: best gaming headsets 2026,https://www.tomshardware.com/peripherals/gaming-headsets/best-gaming-headsets
+32,ASUS_DELTA2,Review/Retailer/News,Tom's Hardware: best gaming headsets 2026,https://www.tomshardware.com/peripherals/gaming-headsets/best-gaming-headsets
+33,TB_ATLASAIR,Review/Retailer/News,Tom's Hardware: best gaming headsets 2026,https://www.tomshardware.com/peripherals/gaming-headsets/best-gaming-headsets
+34,TB_STEALTHPRO2,Review/Retailer/News,Tom's Hardware: best gaming headsets 2026,https://www.tomshardware.com/peripherals/gaming-headsets/best-gaming-headsets
+35,KLIPSCH_HP3,Review/Retailer/News,Crutchfield: Klipsch Heritage HP-3,https://www.crutchfield.com/S-eGAgXqFkhqK/p_714HP3EB/Klipsch-Heritage-HP-3-Ebony.html?tp=60835&
+36,APPLE_AIRPODSMAX2,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+37,SONY_1000XCOLLEXION,Review/Retailer/News,PriceSpy: Sony 1000X The ColleXion specs,https://pricespy.co.uk/articles/sony-unveils-the-new-1000x-the-collexion
+38,SONY_CH730N,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+39,BOSE_QCHP2,Review/Retailer/News,Gear Patrol: best new over-ears of 2026,https://www.gearpatrol.com/audio/best-new-over-ear-headphones-2026-november-update/
+40,BEATS_360,Review/Retailer/News,Gear Patrol: best new over-ears of 2026,https://www.gearpatrol.com/audio/best-new-over-ear-headphones-2026-november-update/
+41,SONOS_ACEULTRA,Review/Retailer/News,Gear Patrol: best new over-ears of 2026,https://www.gearpatrol.com/audio/best-new-over-ear-headphones-2026-november-update/
+42,TECH_EAHA1000,Review/Retailer/News,What Hi-Fi: Technics EAH-A1000,https://www.whathifi.com/headphones/wireless-headphones/technics-eah-a1000
+43,SKULL_CRUSHER1080,Review/Retailer/News,Gear Patrol: best new over-ears of 2026,https://www.gearpatrol.com/audio/best-new-over-ear-headphones-2026-november-update/
+44,FIIO_EH13,Review/Retailer/News,Gear Patrol: best new over-ears of 2026,https://www.gearpatrol.com/audio/best-new-over-ear-headphones-2026-november-update/
+45,FIIO_FT15,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+46,FIIO_JT9,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+47,FIIO_SNOWSKYNATURE,Review/Retailer/News,Gear Patrol: best wired headphones of 2026,https://www.gearpatrol.com/audio/best-wired-headphone-releases-2026-december-update/
+48,AUNE_AR3000,Review/Retailer/News,Headphones.com 2026 buying guide,https://headphones.com/blogs/buying-guides/hp-buying-guide
+49,AUNE_AR9000,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+50,MEZE_STRADA,Review/Retailer/News,Upscale Audio: Meze Strada specs,https://upscaleaudio.com/products/meze-audio-strada-dynamic-driver-closed-back-headphones
+51,MEZE_ARTA,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+52,MEZE_99CLASSICS2,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+53,HIFIMAN_HE6REMASTERED,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+54,HIFIMAN_ARYAWIFI,Review/Retailer/News,Gear Patrol: best new over-ears of 2026,https://www.gearpatrol.com/audio/best-new-over-ear-headphones-2026-november-update/
+55,HIFIMAN_HE1000WIFI,Review/Retailer/News,Major HiFi: CanJam NYC 2026 preview,https://majorhifi.com/what-to-look-out-for-at-canjam-nyc-2026/
+56,DCA_AEONCORE,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+57,AUDEZE_MM520,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+58,AUDEZE_MAXWELL2ANC,Review/Retailer/News,Cool Kids Audio: CanJam London 2026,https://coolkidsaudio.com/en/blogs/news/canjam-london-2026-ce-quil-fallait-retenir-du-salon-casque
+59,AUSTRIAN_THEARRANGER,Review/Retailer/News,Headphonesty: best headphones of 2026,https://www.headphonesty.com/2026/12/best-headphones-2026-according-reviews-worldwide/
+60,KLIPSCH_STRATOSHP2,Review/Retailer/News,Residential Systems: Klipsch Stratos series,https://www.residentialsystems.com/technology/audio/klipsch-debuts-stratos-series-premium-headphones
+61,KLIPSCH_STRATOSHP3,Review/Retailer/News,Residential Systems: Klipsch Stratos series,https://www.residentialsystems.com/technology/audio/klipsch-debuts-stratos-series-premium-headphones
+62,ATECH_ADX7000,Review/Retailer/News,Audio46: ATH-AWX7000 review and ADX7000 comparison,https://audio46.com/es/blogs/headphones/audio-technica-ath-awx7000-review-new-dynamic-closed-back
+63,ATECH_AWX7000,Review/Retailer/News,Audio46: ATH-AWX7000 review and ADX7000 comparison,https://audio46.com/es/blogs/headphones/audio-technica-ath-awx7000-review-new-dynamic-closed-back
+64,ATECH_WP900SE,Review/Retailer/News,Gear Patrol: best wired headphones of 2026,https://www.gearpatrol.com/audio/best-wired-headphone-releases-2026-december-update/
+65,FINAL_DX3000CL,Review/Retailer/News,Audio46: Final DX3000CL,https://audio46.com/collections/audiophile/products/final-audio-dx3000cl-closed-back-headphones
+66,FINAL_DX4000CL,Review/Retailer/News,Hifi Pig: Final DX4000CL specs,https://www.hifipig.com/?p=245353
+67,FINAL_DX10000CL,Review/Retailer/News,Audio46: Final DX10000CL,https://audio46.com/es/blogs/headphones/final-audio-dx10000cl-review-9k-price-tag-diamond-driver
+68,GRADO_HP100SE,Review/Retailer/News,Son-Video: Grado Signature line,https://blog.son-video.com/en/2026/07/grado-has-added-four-new-models-to-its-prestigious-signature-line/
+69,GRADO_S950,Review/Retailer/News,Son-Video: Grado Signature line,https://blog.son-video.com/en/2026/07/grado-has-added-four-new-models-to-its-prestigious-signature-line/
+70,GRADO_S750,Review/Retailer/News,TechRadar: Grado S750,https://www.techradar.com/audio/headphones/grado-signature/s750/review
+71,GRADO_S350,Review/Retailer/News,Gear Patrol: Grado S350,https://www.gearpatrol.com/audio/grado-signature-s350-headphones/
+72,GRADO_S150,Review/Retailer/News,Major HiFi: Grado S150 specs,https://majorhifi.com/grado-signature-s150-announced-new-44mm-drivers-and-detachable-cables-for-295/
+73,THIEAUDIO_CYPHER,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+74,DUNU_MORTISE,Review/Retailer/News,Bloom Audio: best new audiophile headphones of 2026,https://bloomaudio.com/blogs/articles/the-best-new-audiophile-headphones-of-2026
+75,HEDD_HEDDPHONE2GT,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+76,SENDY_EGRET,Review/Retailer/News,ecoustics: best wired headphones of 2026,https://www.ecoustics.com/articles/best-headphones/
+77,MOONDROP_SKYLAND,Review/Retailer/News,Gear Patrol: best new over-ears of 2026,https://www.gearpatrol.com/audio/best-new-over-ear-headphones-2026-november-update/
+78,SENN_HD400U,Review/Retailer/News,Gear Patrol: best wired headphones of 2026,https://www.gearpatrol.com/audio/best-wired-headphone-releases-2026-december-update/
